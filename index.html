@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Radio Ramadan Bradford</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: white;
+      color: black;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .powered {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .logo {
+      width: 250px;
+      margin: 20px 0;
+    }
+
+    .player-box {
+      margin: 30px 0;
+    }
+
+    .social {
+      margin-top: 40px;
+      font-size: 18px;
+    }
+
+    .social a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .social a:hover {
+      color: #cc0000;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Radio Ramadan Bradford</h1>
+
+<div class="powered">
+  Powered by Spice Digital UK
+</div>
+
+<!-- Spice Digital Logo -->
+<img src="spice-logo.jpg" class="logo" alt="Spice Digital UK Logo">
+
+<div class="player-box">
+  <!-- ShoutStream Player -->
+  <script src="https://shoutstream.co.uk/player-min.js"></script>
+  <script id="radioFloPlayer">
+  radioFloPlayer.embed({
+    'url': 'https://s5.myradiostream.com/42724/listen.mp3',
+    'station-name': 'Radio Ramadan Bradford',
+    'autoplay': true,
+    'skin': 'dark',
+    'width': 300
+  });
+  </script>
+</div>
+
+<div class="social">
+  Follow us on TikTok:<br>
+  <a href="https://www.tiktok.com/@spice_media_group?_r=1&_t=ZN-93zDnY0WIx4" target="_blank">
+    @spice_media_group
+  </a>
+</div>
+
+</body>
+</html>
